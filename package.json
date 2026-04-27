@@ -1,0 +1,11 @@
+{
+  "name": "baby-tip",
+  "version": "1.0.0",
+  "description": "Daily baby development tip generator and Telegram sender",
+  "type": "commonjs",
+  "scripts": {
+    "generate": "node src/generate.js",
+    "send": "node src/send.js",
+    "setup-cron": "bash setup-cron.sh"
+  }
+}
